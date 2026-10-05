@@ -1,66 +1,96 @@
-<h1 align="center">Hi there, I'm Ranjana Rao 👋</h1>
+# Hi, I'm Ranjana Rao 👋
 
-<p align="center">
-  <em>Python Learner | Beginner Developer | Building Small Projects</em>
-</p>
+### B.Tech CSE Student | Python | AI/ML | Linux | Cybersecurity 🔐
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ranjana-rao-9a1866326">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <img src="https://img.shields.io/badge/Python-Learner-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Focus-Cybersecurity-informational?style=flat" alt="Cybersecurity"/>
-</p>
+🎓 3rd Year B.Tech Computer Science Engineering Student  
+🐍 Learning Python through hands-on projects  
+🤖 Exploring Artificial Intelligence & Machine Learning  
+🐧 Building Linux & cybersecurity fundamentals  
+💻 Practicing Git, GitHub and problem solving  
+🚀 Open to Internship Opportunities
 
 ---
 
-### 🌱 About Me
+## 👩‍💻 About Me
 
-- 🐍 Learning **Python**, one project at a time
-- 🔐 Interested in **cybersecurity** — building tools around encryption, phishing detection, and password security
-- 🛠️ Currently exploring **AI training projects**
-- 📚 Always open to learning new things and improving my code
-- 💬 Ask me about Python basics or beginner cybersecurity concepts
+I'm a passionate B.Tech CSE student interested in **Python, AI/ML,
+Linux and Cybersecurity**.
 
----
+I enjoy learning by building practical projects and continuously
+improving my programming and technical skills.
 
-### 🚀 Featured Projects
-
-| Project | Description |
-|---|---|
-| 🔑 [Password Strength Checker](https://github.com/Ranjanarao/Password-Strength-Checker) | A Python tool that classifies passwords as Weak, Medium, or Strong using security validation rules |
-| 🔒 [Basic Encryption and Decryption](https://github.com/Ranjanarao/Basic-Encryption-and-Decryption) | A Caesar Cipher–based encryption/decryption tool demonstrating basic cryptography concepts |
-| 🎣 [Phishing Awareness Analysis](https://github.com/Ranjanarao/Phishing-Awareness-Analysis) | Analyzes emails/messages to detect phishing attempts and flag suspicious keywords |
-| 🤖 [AI Training Project](https://github.com/Ranjanarao/AI-Training-Project) | A hands-on project exploring AI/Python training concepts |
-| 👣 [First Demo Class](https://github.com/Ranjanarao/First-demo-class) | My very first repository — where the journey began |
+Currently, I'm focusing on Python, AI/ML, Linux, networking and
+cybersecurity fundamentals while preparing for internship opportunities.
 
 ---
 
-### 🧰 Tech & Tools
+## 🛠️ Tech & Tools
 
-<p>
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ranjanarao&show_icons=true&theme=default" alt="Ranjana's GitHub Stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ranjanarao" alt="Ranjana's GitHub Streak" height="165"/>
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![AI](https://img.shields.io/badge/AI%2FML-412991?style=for-the-badge&logo=ai&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-111827?style=for-the-badge&logo=hackthebox&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ---
 
-### 📫 Connect with Me
+## 🚀 Featured Projects
 
-<p>
-  <a href="https://www.linkedin.com/in/ranjana-rao-9a1866326">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+🔐 **Password Strength Checker**  
+Python-based tool to classify passwords as Weak, Medium or Strong.
 
-<p align="center"><em>⭐️ Thanks for stopping by — always happy to connect and collaborate!</em></p>
+🔒 **Basic Encryption & Decryption**  
+Python project based on the Caesar Cipher algorithm.
+
+🎣 **Phishing Awareness Analysis**  
+Python-based project for identifying phishing indicators and suspicious keywords.
+
+🤖 **AI Training Project**  
+Hands-on project exploring AI and Python concepts.
+
+---
+
+## 📚 Currently Learning
+
+- 🐍 Python
+- 🤖 Artificial Intelligence & Machine Learning
+- 🐧 Linux
+- 🔐 Cybersecurity
+- 🌐 Computer Networking
+- 🛡️ Security Fundamentals
+- 🔧 Git & GitHub
+
+---
+
+## 💼 Open to Internship Opportunities
+
+I'm currently looking for internship opportunities where I can:
+
+✨ Apply my technical skills  
+✨ Work on real-world projects  
+✨ Learn from experienced professionals  
+✨ Contribute to a development or security team
+
+**Interested in:** Python | AI/ML | Cybersecurity | IT
+
+---
+
+## 📊 GitHub Activity
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Ranjanarao&theme=tokyonight&hide_border=true)
+
+---
+
+## 📫 Connect With Me
+
+📧 **Email:** ranjanasinghrao2538@gmail.com
+
+💼 **LinkedIn:** [Ranjana Rao](https://www.linkedin.com/in/ranjana-rao-9a1866326/)
+
+🐙 **GitHub:** [@Ranjanarao](https://github.com/Ranjanarao)
+
+---
+
+⭐ Thanks for visiting my profile!
